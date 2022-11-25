@@ -8,7 +8,7 @@
 + "numCompleted": 23,
 ```
 
-> **Note** No missing data.
+> **Note** There is no missing data.
 
 ---
 
@@ -20,7 +20,7 @@
 + "numCompleted": 1,
 ```
 
-> **Note** Missing data can be interpolated.
+> **Note** There is prior data, so missing data could be interpolated.
 
 ---
 
@@ -46,4 +46,4 @@
 + "numCompleted": 0,
 ```
 
-> **Note** Missing data can be interpolated.
+> **Note** There is prior data, so missing data could be interpolated.
