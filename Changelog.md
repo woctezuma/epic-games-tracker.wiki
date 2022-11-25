@@ -1,4 +1,6 @@
-Bug fix on November 24, 2022
+## Bug fix on November 24, 2022
+
+---
 
 - `gotham-knights`: no corrupted data, thanks to a quick bug fix.
 ```diff
@@ -8,6 +10,10 @@ Bug fix on November 24, 2022
 + "numCompleted": 23,
 ```
 
+> **Note** No missing data.
+
+---
+
 - `house-party-ae8b27`: corrupted data between October 19 and November 23, 2022 (5 weeks).
 ```diff
 - "numProgressed": 276,
@@ -15,6 +21,10 @@ Bug fix on November 24, 2022
 + "numProgressed": 3240,
 + "numCompleted": 1,
 ```
+
+> **Note** Missing data can be interpolated.
+
+---
 
 - `idle-champions-of-the-forgotten-realms`: corrupted data up to November 23, 2022.
 ```diff
@@ -26,6 +36,10 @@ Bug fix on November 24, 2022
 + "maxRarity": 0.2
 ```
 
+> **Note** Missing data cannot be retrieved.
+
+---
+
 - `pathfinder-wrath-of-the-righteous`: corrupted data between November 12 and November 23, 2022 (1.5 weeks).
 ```diff
 - "numProgressed": 1068,
@@ -33,3 +47,5 @@ Bug fix on November 24, 2022
 + "numProgressed": 2306,
 + "numCompleted": 0,
 ```
+
+> **Note** Missing data can be interpolated.
