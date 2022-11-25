@@ -1,7 +1,5 @@
 ## Bug fix on November 24, 2022
 
----
-
 - `gotham-knights`: no corrupted data, thanks to a quick bug fix.
 ```diff
 - "numProgressed": 347,
