@@ -8,7 +8,7 @@ Bug fix on November 24, 2022
 + "numCompleted": 23,
 ```
 
-- `house-party-ae8b27`: corrupted data between October 19 and November 23, 2022.
+- `house-party-ae8b27`: corrupted data between October 19 and November 23, 2022 (5 weeks).
 ```diff
 - "numProgressed": 276,
 - "numCompleted": 6,
@@ -26,7 +26,7 @@ Bug fix on November 24, 2022
 + "maxRarity": 0.2
 ```
 
-- `pathfinder-wrath-of-the-righteous`: corrupted data between November 12 and November 23, 2022.
+- `pathfinder-wrath-of-the-righteous`: corrupted data between November 12 and November 23, 2022 (1.5 weeks).
 ```diff
 - "numProgressed": 1068,
 - "numCompleted": 1068,
