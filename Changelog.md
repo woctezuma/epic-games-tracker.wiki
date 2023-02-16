@@ -6,7 +6,7 @@
 + "numCompleted": 0,
 ```
 
-> **Note** There is no missing data, because the game has not yet been released and stats are equal to the minimum (zero).
+> **Note** There is no missing data, because the game has not yet been released and stats are equal to the minimum (zero).🥹
 
 ---
 
@@ -26,7 +26,7 @@
 + "numCompleted": 0,
 ```
 
-> **Note** There is no missing data, because the game was released **in the afternoon** on the day the bug was fixed.
+> **Note** There is no missing data, because the game was released **in the afternoon** on the day the bug was fixed.🥹
 
 ---
 
@@ -48,7 +48,7 @@
 + "numCompleted": 23,
 ```
 
-> **Note** There is no missing data.
+> **Note** There is no missing data.🥹
 
 ---
 
@@ -60,7 +60,7 @@
 + "numCompleted": 1,
 ```
 
-> **Note** There is prior data, so missing data could be interpolated.
+> **Note** There is prior data, so missing data could be interpolated.📈
 
 ---
 
@@ -86,4 +86,4 @@
 + "numCompleted": 0,
 ```
 
-> **Note** There is prior data, so missing data could be interpolated.
+> **Note** There is prior data, so missing data could be interpolated.📈
