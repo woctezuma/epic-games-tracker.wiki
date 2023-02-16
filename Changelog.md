@@ -13,6 +13,10 @@
 > **Note** There is no missing data, because the game been released in the afternoon on February 15, 2023.
 
 - `saints-row-iv-re-elected`
+```diff
++ "numProgressed": 40178,
++ "numCompleted": 2,
+```
 
 > **Note** Missing data cannot be retrieved.
 
