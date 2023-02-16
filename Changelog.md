@@ -8,6 +8,8 @@
 
 > **Note** There is no missing data, because the game has not yet been released and stats are equal to the minimum (zero).
 
+---
+
 - `ghostbusters-spirits-unleashed`: no data up to February 15, 2023.
 ```diff
 + "numProgressed": 18647,
@@ -16,6 +18,8 @@
 
 > **Note** Missing data cannot be retrieved.⚠️
 
+---
+
 - `grand-theft-auto-san-andreas-the-definitive-edition`: no data up to February 15, 2023.
 ```diff
 + "numProgressed": 146,
@@ -23,6 +27,8 @@
 ```
 
 > **Note** There is no missing data, because the game was released **in the afternoon** on the day the bug was fixed.
+
+---
 
 - `saints-row-iv-re-elected`: no data up to February 15, 2023.
 ```diff
