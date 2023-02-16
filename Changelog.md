@@ -6,7 +6,7 @@
 + "numCompleted": 0,
 ```
 
-> **Note** There is no missing data, because the game has not yet been released and stats are equal to the minimum (zero).🥹
+> **Note** There is no missing data, because the game has not yet been released and stats are equal to the minimum (zero).📈
 
 ---
 
