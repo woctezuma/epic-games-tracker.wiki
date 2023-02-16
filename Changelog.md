@@ -22,7 +22,7 @@
 + "numCompleted": 0,
 ```
 
-> **Note** There is no missing data, because the game been released **in the afternoon** on the day the bug was fixed.
+> **Note** There is no missing data, because the game was released **in the afternoon** on the day the bug was fixed.
 
 - `saints-row-iv-re-elected`
 ```diff
