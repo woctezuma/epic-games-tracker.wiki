@@ -1,6 +1,6 @@
 ## Bug fix on February 16, 2022
 
-- `disney-speedstorm`
+- `disney-speedstorm`: no data up to February 15, 2022.
 ```diff
 + "numProgressed": 0,
 + "numCompleted": 0,
@@ -8,7 +8,7 @@
 
 > **Note** There is no missing data, because the game has not yet been released and stats are equal to the minimum (zero).
 
-- `ghostbusters-spirits-unleashed`
+- `ghostbusters-spirits-unleashed`: no data up to February 15, 2022.
 ```diff
 + "numProgressed": 18647,
 + "numCompleted": 27,
@@ -16,7 +16,7 @@
 
 > **Note** Missing data cannot be retrieved.
 
-- `grand-theft-auto-san-andreas-the-definitive-edition`
+- `grand-theft-auto-san-andreas-the-definitive-edition`: no data up to February 15, 2022.
 ```diff
 + "numProgressed": 146,
 + "numCompleted": 0,
@@ -24,7 +24,7 @@
 
 > **Note** There is no missing data, because the game was released **in the afternoon** on the day the bug was fixed.
 
-- `saints-row-iv-re-elected`
+- `saints-row-iv-re-elected`: no data up to February 15, 2022.
 ```diff
 + "numProgressed": 40178,
 + "numCompleted": 2,
