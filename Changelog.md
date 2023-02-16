@@ -5,6 +5,10 @@
 > **Note** There is no missing data, because the game has not been released.
 
 - `ghostbusters-spirits-unleashed`
+```diff
++ "numProgressed": 18647,
++ "numCompleted": 27,
+```
 
 > **Note** Missing data cannot be retrieved.
 
