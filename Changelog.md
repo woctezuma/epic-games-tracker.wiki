@@ -14,7 +14,7 @@
 + "numCompleted": 27,
 ```
 
-> **Note** Missing data cannot be retrieved.
+> **Note** Missing data cannot be retrieved.⚠️
 
 - `grand-theft-auto-san-andreas-the-definitive-edition`: no data up to February 15, 2023.
 ```diff
@@ -30,7 +30,7 @@
 + "numCompleted": 2,
 ```
 
-> **Note** Missing data cannot be retrieved.
+> **Note** Missing data cannot be retrieved.⚠️
 
 ## Bug fix on November 24, 2022
 
@@ -68,7 +68,7 @@
 + "maxRarity": 0.2
 ```
 
-> **Note** Missing data cannot be retrieved.
+> **Note** Missing data cannot be retrieved.⚠️
 
 ---
 
