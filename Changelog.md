@@ -6,7 +6,7 @@
 + "numCompleted": 0,
 ```
 
-> **Note** There is no missing data, because the game has not been released and stats are equal to the minimum (zero).
+> **Note** There is no missing data, because the game has not yet been released and stats are equal to the minimum (zero).
 
 - `ghostbusters-spirits-unleashed`
 ```diff
@@ -22,7 +22,7 @@
 + "numCompleted": 0,
 ```
 
-> **Note** There is no missing data, because the game been released in the afternoon on February 15, 2023.
+> **Note** There is no missing data, because the game been released **in the afternoon** on the day the bug was fixed.
 
 - `saints-row-iv-re-elected`
 ```diff
