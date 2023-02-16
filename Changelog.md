@@ -1,8 +1,12 @@
 ## Bug fix on February 16, 2022
 
 - `disney-speedstorm`
+```diff
++ "numProgressed": 0,
++ "numCompleted": 0,
+```
 
-> **Note** There is no missing data, because the game has not been released.
+> **Note** There is no missing data, because the game has not been released and stats are equal to the minimum (zero).
 
 - `ghostbusters-spirits-unleashed`
 ```diff
@@ -13,6 +17,10 @@
 > **Note** Missing data cannot be retrieved.
 
 - `grand-theft-auto-san-andreas-the-definitive-edition`
+```diff
++ "numProgressed": 146,
++ "numCompleted": 0,
+```
 
 > **Note** There is no missing data, because the game been released in the afternoon on February 15, 2023.
 
