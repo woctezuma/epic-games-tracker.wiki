@@ -1,3 +1,21 @@
+## Bug fix on February 16, 2022
+
+- `disney-speedstorm`
+
+> **Note** There is no missing data, because the game has not been released.
+
+- `ghostbusters-spirits-unleashed`
+
+> **Note** Missing data cannot be retrieved.
+
+- `grand-theft-auto-san-andreas-the-definitive-edition`
+
+> **Note** There is no missing data, because the game been released in the afternoon on February 15, 2023.
+
+- `saints-row-iv-re-elected`
+
+> **Note** Missing data cannot be retrieved.
+
 ## Bug fix on November 24, 2022
 
 - `gotham-knights`: no corrupted data, thanks to a quick bug fix on the day on which the issue happened.
