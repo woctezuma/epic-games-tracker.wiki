@@ -1,3 +1,7 @@
+## Fetching paused for 9 days
+
+Data was not fetched between June 18, 2023 and June 26, 2023 (included).
+
 ## Bug fix on February 16, 2023
 
 - `disney-speedstorm`: no data up to February 15, 2023.
