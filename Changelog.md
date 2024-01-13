@@ -8,7 +8,7 @@ The `sandboxId` of the game "War Hospital" probably changed on January 11, 2024 
 + "war-hospital": "80bb776135c84a43bb4cdeadc6e541c2"
 ```
 
-> **Note** Missing data cannot be retrieved.⚠️
+> **Note** Missing data cannot be retrieved.⚠️ Probably only 3 days missing in total.
 
 ## Fetching paused for 9 days
 
