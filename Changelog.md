@@ -1,3 +1,12 @@
+## Bug fix on January 13, 2024
+
+The `sandboxId` of the game "war-hospital" changed at an unknown date, probably on January 11, 2024 when the game was released.
+
+```diff
+- "war-hospital": "a18f39b19bf0497d8784d5907055a36e"
++ "war-hospital": "80bb776135c84a43bb4cdeadc6e541c2"
+```
+
 ## Fetching paused for 9 days
 
 Data was not fetched between June 18, 2023 and June 26, 2023 (included).
