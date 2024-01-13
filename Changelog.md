@@ -2,10 +2,13 @@
 
 The `sandboxId` of the game "War Hospital" probably changed on January 11, 2024 for the release on [EGS](https://epicgames.com/product/war-hospital) and [Steam](https://store.steampowered.com/app/1553000/War_Hospital/).
 
+- `war-hospital`: no data up to January 13, 2024 (included).
 ```diff
 - "war-hospital": "a18f39b19bf0497d8784d5907055a36e"
 + "war-hospital": "80bb776135c84a43bb4cdeadc6e541c2"
 ```
+
+> **Note** Missing data cannot be retrieved.⚠️
 
 ## Fetching paused for 9 days
 
