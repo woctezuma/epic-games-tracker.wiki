@@ -10,6 +10,14 @@ The `sandboxId` of the game "War Hospital" probably changed on January 11, 2024 
 
 > **Note** Missing data cannot be retrieved.⚠️ In total, there were probably only 3 days of missing data.
 
+## Fetching paused for 1 day
+
+Data was not fetched on December 21, 2023.
+
+## Fetching paused for 1 day
+
+Data was not fetched on November 17, 2023.
+
 ## Fetching paused for 9 days
 
 Data was not fetched between June 18, 2023 and June 26, 2023 (included).
